@@ -13,7 +13,16 @@ npm run preview  # preview the production build locally
 
 ## Deployment
 
-Both providers build with `npm run build` and publish the `dist/` folder.
+The site builds with `npm run build` and publishes `dist/`.
+
+### Cloudflare Workers (current)
+
+1. Connect this repo using **Workers Builds**.
+2. Use build command `npm run build`.
+3. Use deploy command `npx wrangler deploy`.
+4. Use preview command `npx wrangler preview`.
+
+`wrangler.jsonc` points Wrangler at `dist` and enables preview URLs.
 
 ### Cloudflare Pages
 
@@ -30,6 +39,5 @@ Both providers build with `npm run build` and publish the `dist/` folder.
 
 ## Custom domain
 
-The sample domain is set in `astro.config.mjs` (`site` option). Replace it with
-your custom domain when ready — both providers issue free SSL certificates for
-custom domains.
+The production URL is set in `astro.config.mjs` (`site` option). Replace it with
+your custom domain when ready.
