@@ -7,5 +7,5 @@ import { defineConfig } from 'astro/config';
 // For Netlify the default preview domain looks like:
 //   your-name.netlify.app
 export default defineConfig({
-  site: 'https://your-name.pages.dev',
+  site: 'https://portfolio-rebuild.heygabylasala.workers.dev',
 });
