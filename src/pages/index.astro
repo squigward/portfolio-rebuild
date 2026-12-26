@@ -1,5 +1,5 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
@@ -25,10 +25,10 @@ const projects = [
 ];
 ---
 
-<Layout title="Your Name — Portfolio" description="Portfolio of Your Name — developer and designer.">
+<BaseLayout title="Your Name — Portfolio" description="Portfolio of Your Name — developer and designer.">
   <Header />
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="hero">
       <p class="intro">Hi, I'm</p>
       <h1>Your Name</h1>
@@ -73,7 +73,7 @@ const projects = [
   </main>
 
   <Footer />
-</Layout>
+</BaseLayout>
 
 <style>
   main {
